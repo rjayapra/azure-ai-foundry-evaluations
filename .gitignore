@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+*.env
+!.env.template
+
+# Azure
+.azure/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Evaluation results
+results/
+evaluation_results*.json
+evaluation_report*.md
+quickstart_results.json
+quickstart_data.jsonl
+*_cache.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test data (except samples)
+*_test_data.jsonl
+!samples/datasets/*.jsonl
+adversarial_*.jsonl
+jailbreak_*.jsonl
+safety_failures.jsonl
+large_test_data.jsonl
+synthetic_*.jsonl
+rag_test_data.jsonl
+model_*_responses.jsonl
+prod_samples.jsonl
+
+# Monitoring and CI outputs
+metrics_log.csv
+ab_test_results.csv
+ci_results/
+monitoring/
